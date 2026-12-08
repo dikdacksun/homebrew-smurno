@@ -1,7 +1,7 @@
 # Собирается scripts/release.sh из packaging/homebrew/smurno.rb.in — руками не править.
 cask "smurno" do
-  version "1.5.8"
-  sha256 "0342642988fae7284054beb6a1819241252e64f6b0300fc2b7c0c40f32e98035"
+  version "1.5.9"
+  sha256 "619d2e5331256f38696a2c76feef4ba1c3fabf16d937366f240e958d4e6f0287"
 
   url "https://github.com/dikdacksun/homebrew-smurno/releases/download/v#{version}/Smurno-#{version}.zip"
   name "Smurno"
